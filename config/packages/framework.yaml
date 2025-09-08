@@ -1,0 +1,9 @@
+framework:
+  secret: 'ChangeThisToASecretInProduction'
+  router:
+    utf8: true
+  session:
+    enabled: true
+    storage_id: session.storage.native
+  # For templates
+  templating: true

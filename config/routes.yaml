@@ -1,0 +1,10 @@
+```yaml
+# config/routes.yaml
+
+# Import controller routes defined using PHP attributes (#[Route])
+controllers:
+  resource: '../src/Controller/'
+  type: attribute
+
+# You can add additional YAML-defined routes here if needed.
+```

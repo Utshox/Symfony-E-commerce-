@@ -1,0 +1,23 @@
+# Publish to GitHub - Instructions
+
+1. Initialize git and create first commit:
+
+   git init
+   git add .
+   git commit -m "Initial commit: Symfony e-commerce demo"
+
+2. Create a GitHub repository (manually or via gh CLI):
+
+   # Using GitHub CLI (recommended)
+   gh repo create myshop --public --source=. --remote=origin --push
+
+   # Or create repo on github.com and then add remote:
+   git remote add origin https://github.com/<your-username>/myshop.git
+   git branch -M main
+   git push -u origin main
+
+3. After pushing, enable GitHub Actions in the repository to run CI.
+
+Notes:
+- Do not commit vendor/ or .env.local with secrets.
+- If you want me to prepare a repo using a provided GitHub token, provide the token and repo name and I can prepare an automated push instruction (I cannot push directly without credentials).

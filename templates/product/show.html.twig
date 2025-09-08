@@ -1,0 +1,20 @@
+{# Product detail template #}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{{ product.getName() }} - Demo Shop</title>
+</head>
+<body>
+<h1>{{ product.getName() }}</h1>
+<p>Price: ${{ product.getPrice() }}</p>
+<div>
+    {{ product.getDescription()|raw }}
+</div>
+<p>
+    <a href="{{ path('cart_add', {id: product.getId()}) }}">Add to cart</a>
+    <a href="{{ path('product_list') }}">Back to products</a>
+</p>
+</body>
+</html>
